@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Dự án cá nhân chủ lực">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.2 19.8c-1.8 1.2-2.7 2.8-2.7 2.8s1.6-.9 2.8-2.7"/>
+    <path d="M13.5 18.5L10.5 15.5c2.2-3.5 6.3-6.2 11.3-6.3-.1 5-2.8 9.1-6.3 11.3l-2-2z"/>
+    <path d="M12 14l-3 .5-1.5 2.5 3 .5"/>
+    <path d="M18 20l-.5 3-2.5 1.5-.5-3"/>
+    <circle cx="17.5" cy="14.5" r="1.2" fill="#A4C9EC" stroke="none"/>
+  </g>
+</svg>

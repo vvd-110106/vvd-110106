@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 156" width="1200" height="156" role="img" aria-label="Kết nối với Vũ Văn Đoàn - Backend &amp; FullStack Developer">
+  <defs>
+    <linearGradient id="ft-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1424"/>
+      <stop offset="60%" stop-color="#132238"/>
+      <stop offset="100%" stop-color="#192B40"/>
+    </linearGradient>
+
+    <radialGradient id="ft-glow" cx="85%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#527FA9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0C1424" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="ft-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#527FA9" stroke-width="0.6" stroke-opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="ft-clip">
+      <rect x="0.5" y="0.5" width="1199" height="155" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#ft-clip)">
+    <rect width="1200" height="156" fill="url(#ft-bg)"/>
+    <rect width="1200" height="156" fill="url(#ft-grid)"/>
+    <rect width="1200" height="156" fill="url(#ft-glow)"/>
+
+    <!-- Subtle Technical Horizontal Trace -->
+    <line x1="760" y1="78" x2="1200" y2="78" stroke="#527FA9" stroke-width="1" stroke-opacity="0.28"/>
+    <circle cx="760" cy="78" r="2.2" fill="#A4C9EC" fill-opacity="0.65"/>
+
+    <!-- Left Message with Matching Outline Mail Icon -->
+    <g transform="translate(52, 0)">
+      <g transform="translate(0, 38)">
+        <rect x="0.5" y="0.5" width="35" height="35" rx="9" fill="#132238" stroke="#35567C" stroke-width="1"/>
+        <g transform="translate(8, 10)" fill="none" stroke="#A4C9EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1" y="2" width="18" height="12.5" rx="2"/>
+          <path d="M2 3.5 L10 9.5 L18 3.5"/>
+        </g>
+      </g>
+      <text x="48" y="64" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Roboto', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="0.4">Kết nối với tôi</text>
+      <rect x="48" y="76" width="56" height="2.5" rx="1.25" fill="#A4C9EC"/>
+      <text x="0" y="112" fill="#C4DCF2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Roboto', Arial, sans-serif" font-size="15.5" font-weight="400">Sẵn sàng học hỏi, trao đổi kiến thức và hợp tác phát triển các sản phẩm công nghệ.</text>
+    </g>
+
+    <!-- Right Identity + VVD Technical Rings -->
+    <g transform="translate(888, 78)">
+      <circle r="50" fill="none" stroke="#527FA9" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.45"/>
+      <circle r="38" fill="#0C1424" fill-opacity="0.72" stroke="#527FA9" stroke-width="1.2" stroke-opacity="0.65"/>
+      <circle cx="0" cy="-38" r="2" fill="#A4C9EC"/>
+      <circle cx="0" cy="38" r="2" fill="#A4C9EC"/>
+      <text x="1" y="5" text-anchor="middle" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Roboto', Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="2.2">VVD</text>
+      <line x1="-18" y1="13" x2="18" y2="13" stroke="#A4C9EC" stroke-width="1.2" stroke-opacity="0.75"/>
+    </g>
+
+    <g transform="translate(958, 0)">
+      <text x="0" y="72" fill="#F1F5F9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Roboto', Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">VŨ VĂN ĐOÀN</text>
+      <text x="0" y="96" fill="#A4C9EC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Roboto', Arial, sans-serif" font-size="13" font-weight="500">Backend &amp; FullStack Developer</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="155" rx="14" fill="none" stroke="#2B4563" stroke-width="1"/>
+</svg>

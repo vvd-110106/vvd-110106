@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Sản phẩm kỹ thuật tiêu biểu">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8.5 11.5a1.8 1.8 0 0 1 1.8-1.8h3.7l1.8 2h5.9a1.8 1.8 0 0 1 1.8 1.8v7.2a1.8 1.8 0 0 1-1.8 1.8H10.3a1.8 1.8 0 0 1-1.8-1.8z"/>
+    <polyline points="14 15.6 12.2 17.3 14 19"/>
+    <polyline points="18 15.6 19.8 17.3 18 19"/>
+  </g>
+</svg>

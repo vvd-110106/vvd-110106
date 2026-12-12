@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Hoạt động GitHub">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="9 19 13.5 14.5 17 17 22.5 11"/>
+    <polyline points="19.5 11 22.5 11 22.5 14"/>
+    <line x1="10.5" y1="22.5" x2="10.5" y2="20.5"/>
+    <line x1="14.5" y1="22.5" x2="14.5" y2="18.2"/>
+    <line x1="18.5" y1="22.5" x2="18.5" y2="19.2"/>
+    <line x1="22.5" y1="22.5" x2="22.5" y2="16.2"/>
+  </g>
+</svg>

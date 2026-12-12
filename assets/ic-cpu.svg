@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Hệ sinh thái công nghệ">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="11" y="11" width="10" height="10" rx="2"/>
+    <rect x="14" y="14" width="4" height="4" rx="0.8"/>
+    <path d="M13.5 8.5v2.5M18.5 8.5v2.5M13.5 21v2.5M18.5 21v2.5M8.5 13.5h2.5M8.5 18.5h2.5M21 13.5h2.5M21 18.5h2.5"/>
+  </g>
+</svg>

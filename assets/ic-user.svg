@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Giới thiệu bản thân">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="16" cy="11.5" r="3.5"/>
+    <path d="M9.5 23.5c0-3.2 2.9-5.5 6.5-5.5s6.5 2.3 6.5 5.5"/>
+  </g>
+</svg>
