@@ -54,7 +54,7 @@ Nền tảng hỗ trợ quản lý thời gian cá nhân, lập kế hoạch và
 - **Quản lý ngân sách** và **Phân tích thời gian**.
 
 <p>
-  <a href="https://github.com/vvd-110106/GROUPSYN"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository GROUPSYNC ↗</strong></a>
+  <a href="https://github.com/vvd-110106/GROUPSYN"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository GROUPSYNC</strong> <img src="assets/ic-arrow-up-right.svg" alt="" width="13" height="13" align="absmiddle" /></a>
 </p>
 
 ---
@@ -190,7 +190,7 @@ Hệ thống API ngân hàng xây dựng theo kiến trúc Microservices, xử l
 <sub>Nguồn gốc: Sản phẩm thực hành môn Microservices System Design (`IT214`).</sub>
 
 <p>
-  <a href="https://github.com/vvd-110106/IT214_Session18_Mini"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository RikkeiBank ↗</strong></a>
+  <a href="https://github.com/vvd-110106/IT214_Session18_Mini"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository RikkeiBank</strong> <img src="assets/ic-arrow-up-right.svg" alt="" width="13" height="13" align="absmiddle" /></a>
 </p>
 
 ---
@@ -219,7 +219,7 @@ Hệ thống API ngân hàng xây dựng theo kiến trúc Microservices, xử l
 <sub>Nguồn gốc: Sản phẩm thực hành môn DevOps Fundamentals (`IT209`).</sub>
 
 <p>
-  <a href="https://github.com/vvd-110106/IT209_Session13"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository Campus Hub Plus ↗</strong></a>
+  <a href="https://github.com/vvd-110106/IT209_Session13"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository Campus Hub Plus</strong> <img src="assets/ic-arrow-up-right.svg" alt="" width="13" height="13" align="absmiddle" /></a>
 </p>
 
 ---
@@ -248,7 +248,7 @@ Trợ lý AI hỗ trợ nghiệp vụ tra cứu chính sách và đặt xe công
 <sub>Nguồn gốc: Sản phẩm thực hành môn AI Integration in Action (`IT213`).</sub>
 
 <p>
-  <a href="https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository Vehicle Reservation AI ↗</strong></a>
+  <a href="https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository Vehicle Reservation AI</strong> <img src="assets/ic-arrow-up-right.svg" alt="" width="13" height="13" align="absmiddle" /></a>
 </p>
 
 ---
@@ -259,10 +259,10 @@ Trợ lý AI hỗ trợ nghiệp vụ tra cứu chính sách và đặt xe công
 
 | Dự án | Trọng tâm kỹ thuật | Phân loại |
 | :--- | :--- | :--- |
-| <img src="assets/ic-calendar.svg" alt="" width="18" height="18" align="absmiddle" /> [**GROUPSYNC**](https://github.com/vvd-110106/GROUPSYN)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/GROUPSYN)</sub> | **FullStack · AI**<br/>Lập lịch cộng tác | Cá nhân<br/><sub>Đang phát triển</sub> |
-| <img src="assets/ic-landmark.svg" alt="" width="18" height="18" align="absmiddle" /> [**RikkeiBank**](https://github.com/vvd-110106/IT214_Session18_Mini)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/IT214_Session18_Mini)</sub> | **Backend**<br/>Microservices · Saga | Học tập |
-| <img src="assets/ic-container.svg" alt="" width="18" height="18" align="absmiddle" /> [**Campus Hub Plus**](https://github.com/vvd-110106/IT209_Session13)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/IT209_Session13)</sub> | **FullStack · DevOps**<br/>Docker · CI/CD | Học tập |
-| <img src="assets/ic-brain.svg" alt="" width="18" height="18" align="absmiddle" /> [**Vehicle Reservation AI**](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)</sub> | **Backend · AI**<br/>RAG · Tool Calling | Học tập |
+| <img src="assets/ic-calendar.svg" alt="" width="18" height="18" align="absmiddle" /> [**GROUPSYNC**](https://github.com/vvd-110106/GROUPSYN)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository](https://github.com/vvd-110106/GROUPSYN) <img src="assets/ic-arrow-up-right.svg" alt="" width="11" height="11" align="absmiddle" /></sub> | **FullStack · AI**<br/>Lập lịch cộng tác | Cá nhân<br/><sub>Đang phát triển</sub> |
+| <img src="assets/ic-landmark.svg" alt="" width="18" height="18" align="absmiddle" /> [**RikkeiBank**](https://github.com/vvd-110106/IT214_Session18_Mini)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository](https://github.com/vvd-110106/IT214_Session18_Mini) <img src="assets/ic-arrow-up-right.svg" alt="" width="11" height="11" align="absmiddle" /></sub> | **Backend**<br/>Microservices · Saga | Học tập |
+| <img src="assets/ic-container.svg" alt="" width="18" height="18" align="absmiddle" /> [**Campus Hub Plus**](https://github.com/vvd-110106/IT209_Session13)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository](https://github.com/vvd-110106/IT209_Session13) <img src="assets/ic-arrow-up-right.svg" alt="" width="11" height="11" align="absmiddle" /></sub> | **FullStack · DevOps**<br/>Docker · CI/CD | Học tập |
+| <img src="assets/ic-brain.svg" alt="" width="18" height="18" align="absmiddle" /> [**Vehicle Reservation AI**](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002) <img src="assets/ic-arrow-up-right.svg" alt="" width="11" height="11" align="absmiddle" /></sub> | **Backend · AI**<br/>RAG · Tool Calling | Học tập |
 
 ---
 
