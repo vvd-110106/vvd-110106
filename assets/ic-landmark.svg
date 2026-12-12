@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="RikkeiBank">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <polygon points="16 8.5 23.5 12.5 8.5 12.5 16 8.5"/>
+    <line x1="10.5" y1="15" x2="10.5" y2="20.5"/>
+    <line x1="14.2" y1="15" x2="14.2" y2="20.5"/>
+    <line x1="17.8" y1="15" x2="17.8" y2="20.5"/>
+    <line x1="21.5" y1="15" x2="21.5" y2="20.5"/>
+    <line x1="8.5" y1="23" x2="23.5" y2="23"/>
+  </g>
+</svg>

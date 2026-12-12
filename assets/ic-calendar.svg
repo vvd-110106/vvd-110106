@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="GROUPSYNC">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#181D40" stroke="#4338CA" stroke-width="1"/>
+  <g fill="none" stroke="#A5B4FC" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8.5" y="10.5" width="15" height="13" rx="2"/>
+    <line x1="12.5" y1="8" x2="12.5" y2="12"/>
+    <line x1="19.5" y1="8" x2="19.5" y2="12"/>
+    <line x1="8.5" y1="14.5" x2="23.5" y2="14.5"/>
+    <circle cx="12.5" cy="18" r="0.9" fill="#A5B4FC" stroke="none"/>
+    <circle cx="16" cy="18" r="0.9" fill="#A5B4FC" stroke="none"/>
+    <circle cx="19.5" cy="18" r="0.9" fill="#A5B4FC" stroke="none"/>
+    <circle cx="12.5" cy="21" r="0.9" fill="#A5B4FC" stroke="none"/>
+    <circle cx="16" cy="21" r="0.9" fill="#A5B4FC" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Vehicle Reservation AI">
+  <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#132238" stroke="#2B4563" stroke-width="1"/>
+  <g fill="none" stroke="#A4C9EC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M16 9v14"/>
+    <path d="M16 11a3 3 0 0 0-5.2 1.2 2.8 2.8 0 0 0-1.3 4.8 2.8 2.8 0 0 0 2 4.5 2.8 2.8 0 0 0 4.5-.5"/>
+    <path d="M16 11h3.5"/>
+    <path d="M16 16h5"/>
+    <path d="M16 21h3.5"/>
+    <circle cx="20.8" cy="11" r="1.2" fill="#A4C9EC" stroke="none"/>
+    <circle cx="22.3" cy="16" r="1.2" fill="#A4C9EC" stroke="none"/>
+    <circle cx="20.8" cy="21" r="1.2" fill="#A4C9EC" stroke="none"/>
+  </g>
+</svg>

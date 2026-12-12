@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong><a href="#gioi-thieu">Giới thiệu</a></strong> &nbsp;·&nbsp; <strong><a href="#cong-nghe">Công nghệ</a></strong> &nbsp;·&nbsp; <strong><a href="#du-an">Dự án</a></strong> &nbsp;·&nbsp; <strong><a href="#hoat-dong">Hoạt động</a></strong>
+  <strong><a href="#gioi-thieu">Giới thiệu</a></strong> &nbsp;·&nbsp; <strong><a href="#cong-nghe">Công nghệ</a></strong> &nbsp;·&nbsp; <strong><a href="#du-an">Dự án</a></strong> &nbsp;·&nbsp; <strong><a href="#danh-muc">Danh mục</a></strong>
 </p>
 
 </div>
@@ -31,27 +31,31 @@ Tôi quan tâm đến việc xây dựng các ứng dụng có tính thực ti�
 
 ---
 
-## <img src="assets/ic-rocket.svg" alt="" width="28" height="28" align="absmiddle" /> &nbsp;Dự án cá nhân chủ lực — GROUPSYNC
+## <img src="assets/ic-rocket.svg" alt="" width="28" height="28" align="absmiddle" /> &nbsp;Dự án cá nhân chủ lực
 
 <p align="center">
   <a href="https://github.com/vvd-110106/GROUPSYN">
-    <img src="assets/groupsync-banner.svg" alt="GROUPSYNC — AI-Powered Collaborative Planning &amp; Scheduling Platform" width="100%" />
+    <img src="assets/groupsync-banner.svg" alt="GROUPSYNC — Nền tảng lập lịch và lập kế hoạch cộng tác tích hợp AI" width="100%" />
   </a>
 </p>
 
-**GROUPSYNC** — *AI-Powered Collaborative Planning & Scheduling Platform*  
-**Phân loại:** Dự án cá nhân chủ lực &nbsp;·&nbsp; **Trạng thái:** 🚧 Đang phát triển
+### <img src="assets/ic-calendar.svg" alt="" width="24" height="24" align="absmiddle" /> &nbsp;GROUPSYNC
+
+**Nền tảng lập lịch và lập kế hoạch cộng tác tích hợp AI**  
+<sub><em>AI-Powered Collaborative Planning &amp; Scheduling Platform</em> &nbsp;·&nbsp; Dự án cá nhân chủ lực &nbsp;·&nbsp; 🚧 Đang phát triển</sub>
 
 Nền tảng hỗ trợ quản lý thời gian cá nhân, lập kế hoạch và sắp xếp lịch trình cộng tác, kết hợp các tính năng đề xuất thông minh bằng AI.
 
 **Các nhóm tính năng định hướng phát triển** *(đang được triển khai theo lộ trình riêng)*:
 
-- **Quản lý lịch cá nhân** & **Lập lịch cộng tác** cho nhóm
-- **Đề xuất thông minh bằng AI** & **Phát hiện trùng lịch** tự động
-- **Thông báo và nhắc lịch** & **Lập kế hoạch hành trình**
-- **Quản lý ngân sách** & **Phân tích thời gian**
+- **Quản lý lịch cá nhân** và **Lập lịch cộng tác** cho nhóm.
+- **Đề xuất thông minh bằng AI** và **Phát hiện trùng lịch** tự động.
+- **Thông báo, nhắc lịch** và **Lập kế hoạch hành trình**.
+- **Quản lý ngân sách** và **Phân tích thời gian**.
 
-**[Khám phá dự án GROUPSYNC →](https://github.com/vvd-110106/GROUPSYN)**
+<p>
+  <a href="https://github.com/vvd-110106/GROUPSYN"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository GROUPSYNC ↗</strong></a>
+</p>
 
 ---
 
@@ -129,11 +133,14 @@ Nền tảng hỗ trợ quản lý thời gian cá nhân, lập kế hoạch và
   <img src="https://img.shields.io/badge/Kafka-192B40?style=flat-square&logo=apachekafka&logoColor=FFFFFF" alt="Apache Kafka" height="28" />
 </p>
 
-**DevOps & Infrastructure**
+**DevOps & Development Tools**
 <p>
   <img src="https://img.shields.io/badge/Docker-192B40?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="28" />
   <img src="https://img.shields.io/badge/GitHub_Actions-192B40?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" height="28" />
   <img src="https://img.shields.io/badge/Nginx-192B40?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" height="28" />
+  <img src="https://img.shields.io/badge/Git-192B40?style=flat-square&logo=git&logoColor=F05032" alt="Git" height="28" />
+  <img src="https://img.shields.io/badge/Gradle-192B40?style=flat-square&logo=gradle&logoColor=6AC4A6" alt="Gradle" height="28" />
+  <img src="https://img.shields.io/badge/Maven-192B40?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" height="28" />
 </p>
 
 **AI & LLM Integration**
@@ -144,15 +151,12 @@ Nền tảng hỗ trợ quản lý thời gian cá nhân, lập kế hoạch và
   <img src="https://img.shields.io/badge/Pgvector-192B40?style=flat-square" alt="Pgvector" height="28" />
 </p>
 
-**Testing & Development Tools**
+**Testing & API Tools**
 <p>
   <img src="https://img.shields.io/badge/JUnit-192B40?style=flat-square&logo=junit5&logoColor=25A162" alt="JUnit" height="28" />
   <img src="https://img.shields.io/badge/Mockito-192B40?style=flat-square" alt="Mockito" height="28" />
   <img src="https://img.shields.io/badge/Postman-192B40?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman" height="28" />
   <img src="https://img.shields.io/badge/Swagger-192B40?style=flat-square&logo=swagger&logoColor=85EA2D" alt="Swagger" height="28" />
-  <img src="https://img.shields.io/badge/Git-192B40?style=flat-square&logo=git&logoColor=F05032" alt="Git" height="28" />
-  <img src="https://img.shields.io/badge/Gradle-192B40?style=flat-square&logo=gradle&logoColor=6AC4A6" alt="Gradle" height="28" />
-  <img src="https://img.shields.io/badge/Maven-192B40?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" height="28" />
 </p>
 
 ---
@@ -161,16 +165,17 @@ Nền tảng hỗ trợ quản lý thời gian cá nhân, lập kế hoạch và
 
 ## <img src="assets/ic-folder-code.svg" alt="" width="28" height="28" align="absmiddle" /> &nbsp;Sản phẩm kỹ thuật tiêu biểu
 
-### <img src="https://img.shields.io/badge/BACKEND-0C1424?style=flat-square&logo=spring&logoColor=6DB33F" alt="Backend" height="22" align="absmiddle" /> &nbsp;[RikkeiBank — Distributed Banking API](https://github.com/vvd-110106/IT214_Session18_Mini)
+### <img src="assets/ic-landmark.svg" alt="" width="24" height="24" align="absmiddle" /> &nbsp;RikkeiBank
 
-**Lĩnh vực:** Backend · Microservices Architecture  
-Hệ thống API ngân hàng sử dụng kiến trúc Microservices, xử lý giao dịch phân tán, xác thực và phân quyền người dùng.
+**Hệ thống API ngân hàng phân tán**  
+<sub><em>Distributed Banking API</em> &nbsp;·&nbsp; Backend · Microservices Architecture</sub>
 
-- **Kiến trúc phân tán:** 8 Microservices độc lập (`discovery-server`, `config-server`, `api-gateway`, `identity-service`, `customer-service`, `account-service`, `transaction-service`, `notification-service`).
-- **Giao dịch & kháng lỗi:** Saga Pattern (Debit / Credit / Compensate), Apache Kafka và Resilience4j Circuit Breaker.
-- **Bảo mật & bộ nhớ đệm:** API Gateway, JWT Authentication, phân quyền đa vai trò và Redis Cache / Token Blacklist.
-- **Kiểm thử:** 13/13 bài kiểm thử tự động đã vượt qua theo báo cáo gần nhất.
-- **Nguồn gốc:** Sản phẩm thực hành môn Microservices System Design (`IT214`).
+Hệ thống API ngân hàng xây dựng theo kiến trúc Microservices, xử lý giao dịch chuyển khoản phân tán, xác thực và phân quyền người dùng đa vai trò.
+
+- **Kiến trúc phân tán:** 8 Microservices độc lập (`api-gateway`, `discovery-server`, `config-server`, `identity-service`, `customer-service`, `account-service`, `transaction-service`, `notification-service`).
+- **Giao dịch & khả năng kháng lỗi:** Saga Pattern (Debit / Credit / Compensate), Apache Kafka và Resilience4j Circuit Breaker.
+- **Bảo mật:** JWT Authentication, phân quyền đa vai trò và Redis Cache / Token Blacklist.
+- **Kiểm thử:** 13/13 bài kiểm thử tự động đạt theo kết quả kiểm tra gần nhất.
 
 <p>
   <img src="https://img.shields.io/badge/Java-192B40?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" height="24" />
@@ -182,19 +187,25 @@ Hệ thống API ngân hàng sử dụng kiến trúc Microservices, xử lý gi
   <img src="https://img.shields.io/badge/JWT-192B40?style=flat-square" alt="JWT" height="24" />
 </p>
 
-**[Xem mã nguồn RikkeiBank →](https://github.com/vvd-110106/IT214_Session18_Mini)**
+<sub>Nguồn gốc: Sản phẩm thực hành môn Microservices System Design (`IT214`).</sub>
 
-<br/>
+<p>
+  <a href="https://github.com/vvd-110106/IT214_Session18_Mini"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository RikkeiBank ↗</strong></a>
+</p>
 
-### <img src="https://img.shields.io/badge/DEVOPS-0C1424?style=flat-square&logo=docker&logoColor=2496ED" alt="DevOps" height="22" align="absmiddle" /> &nbsp;[Campus Hub Plus — FullStack Application & CI/CD](https://github.com/vvd-110106/IT209_Session13)
+---
 
-**Lĩnh vực:** FullStack · DevOps · CI/CD  
-Ứng dụng FullStack kết hợp quy trình tự động hóa kiểm thử, đóng gói ứng dụng và cấu hình triển khai.
+### <img src="assets/ic-container.svg" alt="" width="24" height="24" align="absmiddle" /> &nbsp;Campus Hub Plus
 
-- **CI/CD Pipeline:** Quy trình 3 giai đoạn bằng GitHub Actions (Test Backend/Frontend → Build & Push Image → Cấu hình Deploy qua Secrets).
-- **Đóng gói & vận hành:** Multi-stage Dockerfile (non-root user), Docker Compose kèm MySQL Healthcheck và Environment Configuration.
-- **Hạ tầng ứng dụng:** Nginx Reverse Proxy, Flyway Migration và 4/4 bài kiểm thử tích hợp đã vượt qua.
-- **Nguồn gốc:** Sản phẩm thực hành môn DevOps Fundamentals (`IT209`).
+**Ứng dụng FullStack và quy trình CI/CD**  
+<sub><em>FullStack Application &amp; CI/CD</em> &nbsp;·&nbsp; FullStack · DevOps · CI/CD</sub>
+
+Ứng dụng FullStack kết hợp quy trình tự động hóa kiểm thử, đóng gói đa tầng và cấu hình triển khai bằng Docker Compose & GitHub Actions.
+
+- **CI/CD Pipeline:** Quy trình 3 giai đoạn bằng GitHub Actions (kiểm thử Backend/Frontend, đóng gói Docker image và cấu hình triển khai qua GitHub Secrets).
+- **Containerization:** Docker, Docker Compose, Multi-stage Build (non-root user) và Environment Configuration.
+- **Hạ tầng ứng dụng:** Nginx Reverse Proxy, MySQL kèm Healthcheck và Flyway Migration.
+- **Kiểm thử:** 4/4 bài kiểm thử tích hợp đạt theo kết quả kiểm tra gần nhất.
 
 <p>
   <img src="https://img.shields.io/badge/Spring_Boot-192B40?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" height="24" />
@@ -205,19 +216,25 @@ Hệ thống API ngân hàng sử dụng kiến trúc Microservices, xử lý gi
   <img src="https://img.shields.io/badge/Nginx-192B40?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" height="24" />
 </p>
 
-**[Xem mã nguồn Campus Hub Plus →](https://github.com/vvd-110106/IT209_Session13)**
+<sub>Nguồn gốc: Sản phẩm thực hành môn DevOps Fundamentals (`IT209`).</sub>
 
-<br/>
+<p>
+  <a href="https://github.com/vvd-110106/IT209_Session13"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository Campus Hub Plus ↗</strong></a>
+</p>
 
-### <img src="https://img.shields.io/badge/AI_INTEGRATION-0C1424?style=flat-square&logo=ollama&logoColor=FFFFFF" alt="AI Integration" height="22" align="absmiddle" /> &nbsp;[Vehicle Reservation AI — Intelligent Reservation Assistant](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)
+---
 
-**Lĩnh vực:** Backend · AI Integration  
-Trợ lý AI hỗ trợ nghiệp vụ đặt xe, kết hợp truy xuất dữ liệu, bộ nhớ hội thoại và gọi công cụ để xử lý yêu cầu.
+### <img src="assets/ic-brain.svg" alt="" width="24" height="24" align="absmiddle" /> &nbsp;Vehicle Reservation AI
 
-- **RAG & Vector Search:** Truy xuất chính sách nội bộ bằng Pgvector kèm ngưỡng tương đồng và trích dẫn nguồn.
-- **Tool Calling & Chat Memory:** Gọi công cụ nghiệp vụ (`@Tool`) kiểm tra xe khả dụng trong cơ sở dữ liệu kết hợp hội thoại đa lượt.
-- **Tích hợp LLM linh hoạt:** Cấu hình chạy với OpenAI-compatible API hoặc Ollama cục bộ; 17/17 bài kiểm thử tự động đã vượt qua.
-- **Nguồn gốc:** Sản phẩm thực hành môn AI Integration in Action (`IT213`).
+**Trợ lý AI hỗ trợ đặt xe thông minh**  
+<sub><em>Intelligent Reservation Assistant</em> &nbsp;·&nbsp; Backend · AI Integration</sub>
+
+Trợ lý AI hỗ trợ nghiệp vụ tra cứu chính sách và đặt xe công tác, kết hợp truy xuất tri thức tài liệu nội bộ, bộ nhớ hội thoại và gọi công cụ nghiệp vụ trực tiếp.
+
+- **Truy xuất tri thức:** Retrieval-Augmented Generation (RAG), Vector Search với Pgvector có ngưỡng tương đồng và trích dẫn nguồn.
+- **Xử lý nghiệp vụ:** Tool Calling (`@Tool`) kết nối trực tiếp tầng nghiệp vụ kiểm tra tồn kho xe trong cơ sở dữ liệu.
+- **Hội thoại thông minh:** LLM Integration linh hoạt (OpenAI-compatible API hoặc Ollama cục bộ) kết hợp Chat Memory đa lượt.
+- **Kiểm thử:** 17/17 bài kiểm thử tự động đạt theo kết quả kiểm tra gần nhất.
 
 <p>
   <img src="https://img.shields.io/badge/Spring_AI-192B40?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring AI" height="24" />
@@ -228,33 +245,24 @@ Trợ lý AI hỗ trợ nghiệp vụ đặt xe, kết hợp truy xuất dữ li
   <img src="https://img.shields.io/badge/LLM-192B40?style=flat-square" alt="LLM" height="24" />
 </p>
 
-**[Xem mã nguồn Vehicle Reservation AI →](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)**
+<sub>Nguồn gốc: Sản phẩm thực hành môn AI Integration in Action (`IT213`).</sub>
+
+<p>
+  <a href="https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002"><img src="assets/ic-github-link.svg" alt="" width="15" height="15" align="absmiddle" /> &nbsp;<strong>Xem repository Vehicle Reservation AI ↗</strong></a>
+</p>
 
 ---
 
-## <img src="assets/ic-list.svg" alt="" width="28" height="28" align="absmiddle" /> &nbsp;Danh mục dự án
+<a id="danh-muc"></a>
 
-| Dự án | Lĩnh vực | Phân loại |
+## <img src="assets/ic-list.svg" alt="" width="28" height="28" align="absmiddle" /> &nbsp;Danh mục sản phẩm & dự án
+
+| Dự án | Trọng tâm kỹ thuật | Phân loại |
 | :--- | :--- | :--- |
-| [**GROUPSYNC**](https://github.com/vvd-110106/GROUPSYN) | FullStack, AI | Dự án cá nhân |
-| [**RikkeiBank**](https://github.com/vvd-110106/IT214_Session18_Mini) | Backend, Microservices | Học tập |
-| [**Campus Hub Plus**](https://github.com/vvd-110106/IT209_Session13) | FullStack, DevOps | Học tập |
-| [**Vehicle Reservation AI**](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002) | Backend, AI | Học tập |
-
----
-
-<a id="hoat-dong"></a>
-
-## <img src="assets/ic-activity.svg" alt="" width="28" height="28" align="absmiddle" /> &nbsp;Hoạt động và thống kê GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vvd-110106&custom_title=GitHub%20Statistics&show_icons=true&hide_rank=true&disable_animations=true&card_width=410&bg_color=0C1424&title_color=A4C9EC&text_color=F1F5F9&icon_color=527FA9&border_color=2B4563&border_radius=10" alt="GitHub Statistics — vvd-110106" width="410" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vvd-110106&layout=compact&langs_count=6&disable_animations=true&card_width=410&bg_color=0C1424&title_color=A4C9EC&text_color=F1F5F9&border_color=2B4563&border_radius=10" alt="Most Used Languages — vvd-110106" width="410" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vvd-110106&disable_animations=true&background=0C1424&border=2B4563&stroke=2B4563&ring=527FA9&fire=A4C9EC&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=A4C9EC&sideLabels=A4C9EC&dates=94A3B8&border_radius=10" alt="GitHub Contribution Streak — vvd-110106" width="495" />
-</p>
+| <img src="assets/ic-calendar.svg" alt="" width="18" height="18" align="absmiddle" /> [**GROUPSYNC**](https://github.com/vvd-110106/GROUPSYN)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/GROUPSYN)</sub> | **FullStack · AI**<br/>Lập lịch cộng tác | Cá nhân<br/><sub>Đang phát triển</sub> |
+| <img src="assets/ic-landmark.svg" alt="" width="18" height="18" align="absmiddle" /> [**RikkeiBank**](https://github.com/vvd-110106/IT214_Session18_Mini)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/IT214_Session18_Mini)</sub> | **Backend**<br/>Microservices · Saga | Học tập |
+| <img src="assets/ic-container.svg" alt="" width="18" height="18" align="absmiddle" /> [**Campus Hub Plus**](https://github.com/vvd-110106/IT209_Session13)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/IT209_Session13)</sub> | **FullStack · DevOps**<br/>Docker · CI/CD | Học tập |
+| <img src="assets/ic-brain.svg" alt="" width="18" height="18" align="absmiddle" /> [**Vehicle Reservation AI**](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)<br/><sub><img src="assets/ic-github-link.svg" alt="" width="12" height="12" align="absmiddle" /> [Repository ↗](https://github.com/vvd-110106/HN-K24-CNTT4_VuVanDoan_002)</sub> | **Backend · AI**<br/>RAG · Tool Calling | Học tập |
 
 ---
 
